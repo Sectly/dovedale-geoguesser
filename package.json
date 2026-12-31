@@ -21,8 +21,8 @@
 		"@webwirejs/client": "^0.1.0",
 		"@webwirejs/hono": "^0.1.0",
 		"@webwirejs/server": "^0.1.0",
-		"hono": "^4.13.27",
-		"nodemailer": "^10.6.10",
+		"hono": "^4.13.28",
+		"nodemailer": "^10.6.11",
 		"sharp": "^0.35.6",
 		"web-push": "^3.6.7"
 	},
